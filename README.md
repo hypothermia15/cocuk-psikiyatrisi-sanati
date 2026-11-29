@@ -45,3 +45,9 @@ Tarayıcıda kayıtlı vaka sorusu yanıtları şık konumuyla saklanır. Bu yü
 ## Lisans
 
 © 2026 Miraç Barış Usta. Tüm hakları saklıdır; ayrıntılar için [LICENSE](LICENSE).
+
+---
+
+## About (English)
+
+**Çocuk Psikiyatrisinin Sanatı** is an interactive Turkish reading guide to Jonathan Williams and Peter Hill’s *The Art of Child and Adolescent Psychiatry* (Cambridge University Press, 2025). Its 22 sessions follow the book’s assessment volume (interviewing, family, formulation, explaining and risk) and pair each topic with current evidence, notes on practice in Türkiye and fictional case questions. Tools include branching case simulations, a screening calculator for predictive values, a formulation worksheet and spaced-repetition review. It contains no quotations or case material from the book and is not affiliated with the authors or publisher. Created by Assoc. Prof. Miraç Barış Usta (Ondokuz Mayıs University). Live site: [miracbarisusta.com/cocuk-psikiyatrisi-sanati](https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/).

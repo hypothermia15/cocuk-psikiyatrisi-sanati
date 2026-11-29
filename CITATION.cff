@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "Bu etkileşimli okuma rehberini kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: "Çocuk Psikiyatrisinin Sanatı: Etkileşimli Okuma Rehberi"
+authors:
+  - family-names: "Usta"
+    given-names: "Miraç Barış"
+    affiliation: "Ondokuz Mayıs University, Faculty of Medicine, Department of Child and Adolescent Psychiatry"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+date-released: 2026-11-25
+url: "https://miracbarisusta.com/cocuk-psikiyatrisi-sanati/"
+repository-code: "https://github.com/hypothermia15/cocuk-psikiyatrisi-sanati"
+abstract: "Williams ve Hill'in Çocuk ve Ergen Psikiyatrisinin Sanatı kitabına eşlik eden etkileşimli okuma rehberi."
+keywords:
+  - child-psychiatry
+  - clinical-interview
+  - psychiatry
+  - medical-education
+  - reading-guide
+  - turkish

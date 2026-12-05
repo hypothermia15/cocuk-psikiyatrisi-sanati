@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/cocuk-psikiyatrisi-sanati/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Çocuk Psikiyatrisinin Sanatı · Okuma Rehberi
 
 Doç. Dr. Miraç Barış Usta’nın, Jonathan Williams ve Peter Hill’in *The Art of Child and Adolescent Psychiatry* (Cambridge University Press, 2025) kitabını çocuk ve ergen psikiyatrisi pratiğine çevirerek okumak için hazırladığı etkileşimli okuma rehberi (Kasım 2026).
